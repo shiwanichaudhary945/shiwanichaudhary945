@@ -25,42 +25,41 @@ I am a BSc (Hons) Computing graduate looking to start my career as a Software QA
     <tr>
       <td align="center">Languages</td>
       <td>
-        <img src="https://shields.io" alt="JavaScript" />
-        <img src="https://shields.io" alt="PHP" />
-        <img src="https://shields.io" alt="SQL" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+        <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
       </td>
     </tr>
     <tr>
       <td align="center">QA &amp; Testing</td>
       <td>
-        <img src="https://shields.io" alt="Manual Testing" />
-        <img src="https://shields.io" alt="Postman" />
-        <img src="https://shields.io" alt="Jira" />
-        <img src="https://shields.io" alt="Playwright" />
+        <img src="https://img.shields.io/badge/Manual_Testing-007ACC?style=for-the-badge" alt="Manual Testing" />
+        <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+        <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
+        <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
       </td>
     </tr>
     <tr>
       <td align="center">Frontend</td>
       <td>
-        <img src="https://shields.io" alt="HTML5" />
-        <img src="https://shields.io" alt="CSS3" />
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
       </td>
     </tr>
     <tr>
       <td align="center">Backend &amp; Database</td>
       <td>
-        <img src="https://shields.io" alt="Laravel" />
-        <img src="https://shields.io" alt="MySQL" />
+        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
       </td>
     </tr>
     <tr>
       <td align="center">Tools &amp; Design</td>
       <td>
-        <img src="https://shields.io" alt="Git" />
-        <img src="https://shields.io" alt="GitHub" />
-        <img src="https://shields.io" alt="Figma" />
+        <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+        <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+        <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
       </td>
     </tr>
   </tbody>
 </table>
-
