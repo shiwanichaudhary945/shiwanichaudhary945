@@ -12,13 +12,55 @@ I am a BSc (Hons) Computing graduate looking to start my career as a Software QA
 - API & Database: Testing REST APIs in Postman and writing SQL queries to check saved data
 - Basics: Git, GitHub, HTML/CSS, JavaScript & Laravel
 
-### Tech Stack
+<h3>Tech Stack</h3>
 
-| Category | Technologies |
-| :---: | :--- |
-| Languages | ![JavaScript](https://shields.io) ![PHP](https://shields.io) ![SQL](https://shields.io) |
-| QA & Testing | ![Manual Testing](https://shields.io) ![Postman](https://shields.io) ![Jira](https://shields.io) ![Playwright](https://shields.io) |
-| Frontend | ![HTML5](https://shields.io) ![CSS3](https://shields.io) |
-| Backend & Database | ![Laravel](https://shields.io) ![MySQL](https://shields.io) |
-| Tools & Design | ![Git](https://shields.io) ![GitHub](https://shields.io) ![Figma](https://shields.io) |
+<table>
+  <thead>
+    <tr>
+      <th align="center">Category</th>
+      <th align="left">Technologies</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">Languages</td>
+      <td>
+        <img src="https://shields.io" alt="JavaScript" />
+        <img src="https://shields.io" alt="PHP" />
+        <img src="https://shields.io" alt="SQL" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center">QA &amp; Testing</td>
+      <td>
+        <img src="https://shields.io" alt="Manual Testing" />
+        <img src="https://shields.io" alt="Postman" />
+        <img src="https://shields.io" alt="Jira" />
+        <img src="https://shields.io" alt="Playwright" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center">Frontend</td>
+      <td>
+        <img src="https://shields.io" alt="HTML5" />
+        <img src="https://shields.io" alt="CSS3" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center">Backend &amp; Database</td>
+      <td>
+        <img src="https://shields.io" alt="Laravel" />
+        <img src="https://shields.io" alt="MySQL" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center">Tools &amp; Design</td>
+      <td>
+        <img src="https://shields.io" alt="Git" />
+        <img src="https://shields.io" alt="GitHub" />
+        <img src="https://shields.io" alt="Figma" />
+      </td>
+    </tr>
+  </tbody>
+</table>
 
