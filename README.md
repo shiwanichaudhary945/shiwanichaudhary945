@@ -4,7 +4,7 @@ I am a BSc (Hons) Computing graduate looking to start my career as a Software QA
 - 🔍 What I Do: Manual Testing, Test Case Writing, Bug Reporting, API Testing & SQL Checks
 - 🛠️ Tools I Use: Postman, Jira, Excel, MySQL, Git & GitHub
 - 💻 My Background: I also did a backend internship in Laravel, which helps me understand how APIs and databases work when testing
-- 🌱 Currently Learning: Web automation using Playwright (JavaScript/TypeScript)
+- 🌱 Currently Learning: Web automation using Playwright 
 
 🧰 My QA Skills
 
