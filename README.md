@@ -1,17 +1,21 @@
-👋 Hi, I'm Shiwani Chaudhary
 
-I am a BSc (Hons) Computing graduate looking to start my career as a Software QA Engineer. I enjoy finding bugs, testing features, and making sure apps work smoothly for users.
-- 🔍 What I Do: Manual Testing, Test Case Writing, Bug Reporting, API Testing & SQL Checks
+# Namaste 🙏, I'm Shiwani Chaudhary
+
+---
+
+
+### 👩‍💻 About Me
+
+- 🎓 BSc (Hons) Computing Graduate from Itahari International College
+- 🔍 Interested in Software Quality Assurance and looking to start my career as a QA Engineer
+- 🧪 Enjoy exploring applications, testing features, writing test cases, and finding bugs to help improve software quality
+- 📝 Familiar with functional testing, regression testing, test case writing, and bug reporting using Jira
+- 🔗 Practising REST API testing with Postman and using SQL queries to verify stored data
 - 🛠️ Tools I Use: Postman, Jira, Excel, MySQL, Git & GitHub
-- 💻 My Background: I also did a backend internship in Laravel, which helps me understand how APIs and databases work when testing
-- 🌱 Currently Learning: Web automation using Playwright 
-
-🧰 My QA Skills
-
-- Manual Testing: Functional testing, regression testing, writing clear test cases in Excel, and reporting bugs in Jira
-- API & Database: Testing REST APIs in Postman and writing SQL queries to check saved data
-- Basics: Git, GitHub, HTML/CSS, JavaScript & Laravel
-
+- 💻 Have backend development experience through an internship using Laravel, which helped me understand APIs and databases
+- 🌱 Currently learning API Testing with Postman, SQL, and Web Automation using Playwright
+- 🎯 Goal: To grow as a QA Engineer and keep learning something new every day
+- ✨ Fun fact: I enjoy finding things that others might overlook!
 
 <h2 style="color:#f1f5f9;">🔗 Tech Stack</h2>
 
@@ -50,6 +54,7 @@ I am a BSc (Hons) Computing graduate looking to start my career as a Software QA
       <td align="center" style="padding:18px; border:1px solid #454a52;">Backend & Database</td>
       <td style="padding:15px; border:1px solid #454a52;">
         <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white">
+          <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white"      alt="Node.js">
         <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white">
       </td>
     </tr>
