@@ -3,18 +3,14 @@
 
 ---
 
-
 ### 👩‍💻 About Me
 
 - 🎓 BSc (Hons) Computing Graduate from Itahari International College
-- 🔍 Interested in Software Quality Assurance and looking to start my career as a QA Engineer
-- 🧪 Enjoy exploring applications, testing features, writing test cases, and finding bugs to help improve software quality
-- 📝 Familiar with functional testing, regression testing, test case writing, and bug reporting using Jira
-- 🔗 Practising REST API testing with Postman and using SQL queries to verify stored data
-- 🛠️ Tools I Use: Postman, Jira, Excel, MySQL, Git & GitHub
-- 💻 Have backend development experience through an internship using Laravel, which helped me understand APIs and databases
-- 🌱 Currently learning API Testing with Postman, SQL, and Web Automation using Playwright
-- 🎯 Goal: To grow as a QA Engineer and keep learning something new every day
+- 🔍 Interested in Software Quality Assurance
+- 🧪 Enjoy testing applications, writing test cases, reporting bugs, and performing API testing
+- 🌱 Currently learning web automation using Playwright
+- 💻 Have backend internship experience with Laravel and understand basic API and database concepts
+- 🎯 Goal: To start my career as a QA Engineer and keep improving my testing skills
 - ✨ Fun fact: I enjoy finding things that others might overlook!
 
 <h2 style="color:#f1f5f9;">🔗 Tech Stack</h2>
