@@ -21,3 +21,4 @@ I am a BSc (Hons) Computing graduate looking to start my career as a Software QA
 | Frontend | ![HTML5](https://shields.io) ![CSS3](https://shields.io) |
 | Backend & Database | ![Laravel](https://shields.io) ![MySQL](https://shields.io) |
 | Tools & Design | ![Git](https://shields.io) ![GitHub](https://shields.io) ![Figma](https://shields.io) |
+
