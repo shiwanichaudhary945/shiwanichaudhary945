@@ -29,7 +29,6 @@ I am a BSc (Hons) Computing graduate looking to start my career as a Software QA
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black">
         <img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white">
         <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white">
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js">
       </td>
     </tr>
     <tr style="background:#171a21;">
@@ -51,7 +50,6 @@ I am a BSc (Hons) Computing graduate looking to start my career as a Software QA
       <td align="center" style="padding:18px; border:1px solid #454a52;">Backend & Database</td>
       <td style="padding:15px; border:1px solid #454a52;">
         <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white">
-          <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js">
         <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white">
       </td>
     </tr>
@@ -64,3 +62,4 @@ I am a BSc (Hons) Computing graduate looking to start my career as a Software QA
     </tr>
   </tbody>
 </table>
+
