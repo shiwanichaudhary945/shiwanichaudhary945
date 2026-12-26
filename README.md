@@ -3,15 +3,15 @@
 
 ---
 
-### 👩‍💻 About Me
+### About Me
 
-- 🎓 BSc (Hons) Computing Graduate from Itahari International College
-- 🔍 Interested in Software Quality Assurance
-- 🧪 Enjoy testing applications, writing test cases, reporting bugs, and performing API testing
-- 🌱 Currently learning web automation using Playwright
-- 💻 Have backend internship experience with Laravel and understand basic API and database concepts
-- 🎯 Goal: To start my career as a QA Engineer and keep improving my testing skills
-- ✨ Fun fact: I enjoy finding things that others might overlook!
+- BSc (Hons) Computing Graduate from Itahari International College
+- Interested in Software Quality Assurance
+- Enjoy testing applications, writing test cases, reporting bugs, and performing API testing
+- Currently learning web automation using Playwright
+- Have backend internship experience with Laravel and understand basic API and database concepts
+- Goal: To start my career as a QA Engineer and keep improving my testing skills
+- Fun fact: I enjoy finding things that others might overlook!
 
 <h2 style="color:#f1f5f9;">🔗 Tech Stack</h2>
 
